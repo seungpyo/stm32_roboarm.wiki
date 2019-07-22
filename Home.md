@@ -12,4 +12,4 @@
 * 홍승표
 
 ### 최근 문서
-[ELF 파일에 대해 알아보자](https://github.com/seungpyo/STM32Cube.wiki.git)
+[ELF 파일에 대해 알아보자](https://github.com/seungpyo/stm32_roboarm.wiki.git)
