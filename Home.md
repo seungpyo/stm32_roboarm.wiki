@@ -13,4 +13,4 @@
 
 ### 공사 중인 문서
 * [ARM Cortex-M Booting Sequence](https://github.com/seungpyo/stm32_roboarm/wiki/ARM-Cortex-M-Booting-Sequence)
-* [ELF 파일에 대해 알아보자](https://https://github.com/seungpyo/stm32_roboarm/wiki/ELF)
+* [ELF 파일에 대해 알아보자](https://github.com/seungpyo/stm32_roboarm/wiki/ELF)
