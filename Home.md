@@ -12,7 +12,7 @@
 * 홍승표
 
 ### 최근 추가 된 문서
-* [Ubuntu 18.04 LTS를 사용하여 STM32 Nucleo64에 프로그램 올리기.burn] (https://github.com/seungpyo/stm32_roboarm/wiki/Ubuntu-18.04-LTS%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-STM32-Nucleo64%EC%97%90-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%98%AC%EB%A6%AC%EA%B8%B0.burn)
+* [Ubuntu 18.04 LTS를 사용하여 STM32 Nucleo64에 프로그램 올리기.burn](https://github.com/seungpyo/stm32_roboarm/wiki/Ubuntu-18.04-LTS%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-STM32-Nucleo64%EC%97%90-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%98%AC%EB%A6%AC%EA%B8%B0.burn)
 * [ARM Cortex-M Booting Sequence](https://github.com/seungpyo/stm32_roboarm/wiki/ARM-Cortex-M-Booting-Sequence)
 
 
