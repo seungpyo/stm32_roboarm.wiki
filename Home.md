@@ -14,3 +14,9 @@
 ### 공사 중인 문서
 * [ARM Cortex-M Booting Sequence](https://github.com/seungpyo/stm32_roboarm/wiki/ARM-Cortex-M-Booting-Sequence)
 * [ELF 파일에 대해 알아보자](https://github.com/seungpyo/stm32_roboarm/wiki/ELF)
+
+### 추가해야할 문서
+* ARM Core 101
+* ARM 어셈블리의 instruction.ssibal
+* Makefile의 작성과 링커 스크립트를.araboza 
+* Ubuntu 18.04 LTS를 사용하여 STM32 Nucleo64에 프로그램 올리기.burn
